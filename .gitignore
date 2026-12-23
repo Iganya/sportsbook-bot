@@ -1,0 +1,5 @@
+.venv/
+ledger.json
+state.json
+bot.log
+screenshots/
