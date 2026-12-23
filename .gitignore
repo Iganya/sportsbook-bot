@@ -3,3 +3,10 @@ ledger.json
 state.json
 bot.log
 screenshots/
+
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+=.mypy_cache/
